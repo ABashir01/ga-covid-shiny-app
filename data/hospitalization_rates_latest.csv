@@ -144,7 +144,7 @@
 "2022-23","Week Ending Date","2022-11-26","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",5.6
 "2022-23","Week Ending Date","2022-12-03","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",7.4
 "2022-23","Week Ending Date","2022-12-10","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",8.6
-"2022-23","Week Ending Date","2022-12-17","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",9.1
+"2022-23","Week Ending Date","2022-12-17","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",9
 "2022-23","Week Ending Date","2022-12-24","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",11.2
 "2022-23","Week Ending Date","2022-12-31","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",14.1
 "2022-23","Week Ending Date","2023-01-07","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",13.3
@@ -170,13 +170,13 @@
 "2022-23","Week Ending Date","2023-05-27","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",1.7
 "2022-23","Week Ending Date","2023-06-03","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",1.1
 "2022-23","Week Ending Date","2023-06-10","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",1.3
-"2022-23","Week Ending Date","2023-06-17","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",1.2
+"2022-23","Week Ending Date","2023-06-17","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",1.1
 "2022-23","Week Ending Date","2023-06-24","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",1.6
 "2022-23","Week Ending Date","2023-07-01","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",1.4
 "2022-23","Week Ending Date","2023-07-08","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",1.3
 "2022-23","Week Ending Date","2023-07-15","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",1.5
 "2022-23","Week Ending Date","2023-07-22","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",2.1
-"2022-23","Week Ending Date","2023-07-29","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",2.6
+"2022-23","Week Ending Date","2023-07-29","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",2.5
 "2022-23","Week Ending Date","2023-08-05","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",3.8
 "2022-23","Week Ending Date","2023-08-12","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",3.7
 "2022-23","Week Ending Date","2023-08-19","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",4.7
@@ -233,7 +233,7 @@
 "2023-24","Week Ending Date","2024-08-10","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",6.2
 "2023-24","Week Ending Date","2024-08-17","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",6.1
 "2023-24","Week Ending Date","2024-08-24","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",5.6
-"2023-24","Week Ending Date","2024-08-31","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",4.8
+"2023-24","Week Ending Date","2024-08-31","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",4.7
 "2023-24","Week Ending Date","2024-09-07","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",3.9
 "2023-24","Week Ending Date","2024-09-14","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",3
 "2023-24","Week Ending Date","2024-09-21","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",1.7
@@ -351,5 +351,6 @@
 "2026-27","Week Ending Date","2026-11-14","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",2.4
 "2026-27","Week Ending Date","2026-11-21","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",2.4
 "2026-27","Week Ending Date","2026-11-28","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",2.5
-"2026-27","Week Ending Date","2026-12-05","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",2.6
-"2026-27","Week Ending Date","2026-12-12","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",1.5
+"2026-27","Week Ending Date","2026-12-05","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",2.7
+"2026-27","Week Ending Date","2026-12-12","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",2.8
+"2026-27","Week Ending Date","2026-12-19","All","All","All","GA","Weekly Rate","Rate per 100,000","Observed",1.7
